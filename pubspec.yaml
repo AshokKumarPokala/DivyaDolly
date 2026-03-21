@@ -1,0 +1,74 @@
+name: singarayakonda_boys
+description: Hyperlocal delivery & services platform for Singarayakonda, Andhra Pradesh.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # Firebase
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  firebase_storage: ^12.0.0
+  firebase_messaging: ^15.0.0
+  firebase_analytics: ^11.0.0
+  firebase_crashlytics: ^4.0.0
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # OTP Input
+  pinput: ^3.0.1
+
+  # HTTP / Networking
+  dio: ^5.4.0
+  http: ^1.2.0
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  # Location & Maps
+  geolocator: ^11.0.0
+  google_maps_flutter: ^2.5.3
+  geocoding: ^3.0.0
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+  # URL / WhatsApp / Calls
+  url_launcher: ^6.2.5
+
+  # Images
+  cached_network_image: ^3.3.1
+
+  # Internationalization (Telugu + English)
+  intl: ^0.19.0
+
+  # UI
+  flutter_svg: ^2.0.9
+  shimmer: ^3.0.0
+  lottie: ^3.0.0
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
